@@ -39,6 +39,20 @@ a{color:var(--gold)}.btn{display:inline-block;background:var(--red);color:#fff;f
 details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
 summary{cursor:pointer;font-weight:800}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
+
+.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0 8px}
+.quick a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:16px 12px;border-radius:16px;color:#fff;text-decoration:none;font-family:Monocraft,monospace;font-size:clamp(16px,3.4vw,21px);text-align:center;text-shadow:2px 2px 0 rgba(0,0,0,.4);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.quick svg{width:26px;height:26px;flex:0 0 auto;fill:#fff}
+.q-tier{background:linear-gradient(135deg,#fc002a,#b3001f);border:2px solid var(--gold)}
+.q-discord{background:#5865F2}.q-yt{background:#e62117}.q-ig{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.quick a:active{transform:scale(.98)}
+.stickybar{display:none}
+@media(max-width:640px){.quick{grid-template-columns:1fr}.quick a{min-height:62px}
+body{padding-bottom:76px}
+.stickybar{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(10,16,29,.96);border-top:1px solid var(--line)}
+.stickybar a,.stickybar button{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;color:#fff;text-decoration:none;font-weight:900;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.sb-tier{background:linear-gradient(135deg,#fc002a,#b3001f);border:1px solid var(--gold)!important}
+.sb-discord{background:#5865F2}.sb-copy{background:var(--panel2);border:1px solid var(--line)!important}}
 </style>
 </head>
 <body>
@@ -48,7 +62,12 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:v
 <p>Looking for a <strong>cracked Indian Minecraft PvP server</strong>? EzPvP is built for Indian players: <strong>ranked duels</strong>, a real <strong>LT6–HT1 tierlist</strong>, <strong>11 modes</strong>, <strong>team fights</strong>, and solo <strong>aim training + bot practice</strong> — no premium account needed, with Asia-region ping and peak activity when India is online.</p>
 <p class="ip">ezuhc.playsmp.xyz</p>
 <p class="muted">Java 1.21.11 · Cracked-friendly · Peak time 5–10 PM IST · EzSMP (Strength SMP) is reached from inside EzPvP</p>
-<p><a class="btn" href="https://ezuhc.github.io/tiers/">Live Tierlist</a><a class="btn alt" href="https://ezuhc.github.io/">EzPvP Home</a><a class="btn alt" href="https://discord.gg/nWdrRYkqTw">Join Discord</a><a class="btn alt" href="https://www.youtube.com/@EzUHC">YouTube @EzUHC</a><a class="btn alt" href="https://www.instagram.com/ezuhc.network/">Instagram @ezuhc.network</a></p>
+<nav class="quick" aria-label="EzPvP quick links">
+<a class="q-tier" href="https://ezuhc.github.io/tiers/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v2h3v4a5 5 0 0 1-5 5h-.42A6 6 0 0 1 13 17.92V20h4v2H7v-2h4v-2.08A6 6 0 0 1 7.42 14H7a5 5 0 0 1-5-5V5h3V3zm0 4H4v2a3 3 0 0 0 3 3V7zm14 0v5a3 3 0 0 0 3-3V7h-3z"/></svg>TIERLIST</a>
+<a class="q-discord" href="https://discord.gg/nWdrRYkqTw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.51 13.78 13.78 0 0 0-.64 1.28 18.27 18.27 0 0 0-5.5 0 13.78 13.78 0 0 0-.64-1.28h-.05A19.74 19.74 0 0 0 3.64 4.37C.53 9.05-.32 13.58.1 18.06a19.9 19.9 0 0 0 6.03 3.03c.49-.66.93-1.37 1.3-2.1a12.9 12.9 0 0 1-1.87-.89c.16-.12.31-.25.46-.38a14.2 14.2 0 0 0 12.04 0c.15.13.3.26.46.38-.6.35-1.22.65-1.87.89.37.73.81 1.44 1.3 2.1a19.84 19.84 0 0 0 6.03-3.03c.5-5.18-.84-9.68-3.66-13.69ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42s.95-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.22 0 2.18 1.1 2.16 2.42 0 1.34-.94 2.42-2.16 2.42Z"/></svg>DISCORD</a>
+<a class="q-yt" href="https://www.youtube.com/@EzUHC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>YouTube @EzUHC</a>
+<a class="q-ig" href="https://www.instagram.com/ezuhc.network/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.15A4 4 0 1 1 16 12a4 4 0 0 1-4 3.99Zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg>Instagram @ezuhc.network</a>
+</nav>
 
 <h2>What "cracked-friendly" means</h2>
 <p>Cracked-friendly means you can join EzPvP <strong>without a premium (paid) Minecraft account</strong>. If you play on a cracked launcher, you are welcome here — same ranked duels, same tierlist, same modes as everyone else. You just need Minecraft <strong>Java Edition 1.21.11</strong> and the server IP above.</p>
@@ -88,5 +107,6 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:v
 <p>EzUHC Network — EzPvP + EzSMP · <a href="https://ezuhc.github.io/">Home</a> · <a href="https://ezuhc.github.io/tiers/">Tierlist</a> · <a href="https://discord.gg/nWdrRYkqTw">Discord</a> · <a href="https://www.youtube.com/@EzUHC">YouTube</a> · <a href="https://www.instagram.com/ezuhc.network/">Instagram</a></p>
 </footer>
 </main>
+<div class="stickybar"><a class="sb-tier" href="https://ezuhc.github.io/tiers/">🏆 Tierlist</a><a class="sb-discord" href="https://discord.gg/nWdrRYkqTw">Discord</a><button class="sb-copy" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('ezuhc.playsmp.xyz');this.textContent='IP Copied!'">Copy IP</button></div>
 </body>
 </html>
