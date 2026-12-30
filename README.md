@@ -1,2 +1,3 @@
-# ezuhc.github.io
-EzPvP — Best Indian Minecraft PvP Server | Ranked Duels, Tierlist, Aim Training. IP: ezuhc.playsmp.xyz
+# EzUHC Network website
+
+Landing page for EzPvP (best Indian Minecraft PvP server). IP: ezuhc.playsmp.xyz — Java 1.21.11, cracked-friendly. Tierlist: https://ezuhc.github.io/tiers/
